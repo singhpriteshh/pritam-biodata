@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "career": "Career",
+    "education": "Education",
+    "family": "Family",
+    "contact": "Contact"
+  },
+  "hero": {
+    "tagline": "Dedicated and detail-oriented professional with a passion for engineering excellence. Specialized in service engineering and problem-solving.",
+    "mechanicalEngineering": "MECHANICAL ENGINEERING",
+    "height": "HEIGHT",
+    "bloodGroup": "BLOOD GROUP",
+    "annualIncome": "ANNUAL INCOME"
+  },
+  "sections": {
+    "personalDetails": "Personal",
+    "detailsAccent": "Details",
+    "professionalDetails": "Professional",
+    "educationDetails": "Education",
+    "familyDetails": "Family",
+    "contactDetails": "Contact"
+  },
+  "personal": {
+    "dateOfBirth": "Date of Birth",
+    "placeOfBirth": "Place of Birth",
+    "rashi": "Rashi",
+    "religion": "Religion",
+    "caste": "Caste",
+    "gotra": "Gotra",
+    "height": "Height",
+    "bloodGroup": "Blood Group",
+    "complexion": "Complexion",
+    "languagesKnown": "Languages Known"
+  },
+  "professional": {
+    "education": "Education",
+    "income": "Income",
+    "description": "Working as a Regional Service Engineer at Stanley Black & Decker, based in USA (having iconic brands like DEWALT, CRAFTSMAN, BLACK+DECKER & STANLEY), with 50,000+ employees and presence in 60+ countries. Overseeing technical support, maintenance, field service teams, warranty solutions, and customer uptime across key regions in India for professional & industrial clients."
+  },
+  "family": {
+    "father": "Father",
+    "mother": "Mother",
+    "sister": "Sister",
+    "brother": "Brother",
+    "qualification": "Qualification",
+    "occupation": "Occupation",
+    "about": "About"
+  },
+  "contact": {
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "letsConnect": "Let's Connect",
+    "connectText": "Interested? Feel free to reach out via phone or visit us at the address above.",
+    "callNow": "📞 Call Now"
+  },
+  "gallery": {
+    "viewPhotos": "View Photos",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "language": {
+    "label": "EN"
+  }
+}

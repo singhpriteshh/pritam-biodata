@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "હોમ",
+    "about": "પરિચય",
+    "career": "કારકિર્દી",
+    "education": "શિક્ષણ",
+    "family": "પરિવાર",
+    "contact": "સંપર્ક"
+  },
+  "hero": {
+    "tagline": "એન્જિનિયરિંગ ઉત્કૃષ્ટતા માટે સમર્પિત અને વિગતવાર વ્યાવસાયિક. સર્વિસ એન્જિનિયરિંગ અને સમસ્યા-નિવારણમાં નિષ્ણાત.",
+    "mechanicalEngineering": "મિકેનિકલ એન્જિનિયરિંગ",
+    "height": "ઊંચાઈ",
+    "bloodGroup": "રક્ત જૂથ",
+    "annualIncome": "વાર્ષિક આવક"
+  },
+  "sections": {
+    "personalDetails": "વ્યક્તિગત",
+    "detailsAccent": "વિગતો",
+    "professionalDetails": "વ્યાવસાયિક",
+    "educationDetails": "શિક્ષણ",
+    "familyDetails": "પારિવારિક",
+    "contactDetails": "સંપર્ક"
+  },
+  "personal": {
+    "dateOfBirth": "જન્મ તારીખ",
+    "placeOfBirth": "જન્મ સ્થળ",
+    "rashi": "રાશિ",
+    "religion": "ધર્મ",
+    "caste": "જાતિ",
+    "gotra": "ગોત્ર",
+    "height": "ઊંચાઈ",
+    "bloodGroup": "રક્ત જૂથ",
+    "complexion": "રંગ",
+    "languagesKnown": "જાણીતી ભાષાઓ"
+  },
+  "professional": {
+    "education": "શિક્ષણ",
+    "income": "આવક",
+    "description": "સ્ટેનલી બ્લેક એન્ડ ડેકરમાં રિજનલ સર્વિસ એન્જિનિયર તરીકે કાર્યરત — USA સ્થિત (પ્રતિષ્ઠિત બ્રાન્ડ: DEWALT, CRAFTSMAN, BLACK+DECKER & STANLEY), 50,000+ કર્મચારીઓ અને 60+ દેશોમાં હાજરી. ભારતના મુખ્ય પ્રદેશોમાં પ્રોફેશનલ અને ઇન્ડસ્ટ્રિયલ ક્લાયન્ટ્સ માટે ટેકનિકલ સપોર્ટ, જાળવણી, ફિલ્ડ સર્વિસ ટીમ, વોરંટી સોલ્યુશન્સ અને ગ્રાહક અપટાઇમની દેખરેખ."
+  },
+  "family": {
+    "father": "પિતા",
+    "mother": "માતા",
+    "sister": "બહેન",
+    "brother": "ભાઈ",
+    "qualification": "લાયકાત",
+    "occupation": "વ્યવસાય",
+    "about": "પરિચય"
+  },
+  "contact": {
+    "address": "સરનામું",
+    "phone": "ફોન",
+    "email": "ઇમેઇલ",
+    "letsConnect": "સંપર્ક કરો",
+    "connectText": "રસ છે? ફોન પર સંપર્ક કરો અથવા ઉપર આપેલા સરનામે મળો.",
+    "callNow": "📞 હમણાં કૉલ કરો"
+  },
+  "gallery": {
+    "viewPhotos": "ફોટો જુઓ",
+    "close": "બંધ કરો",
+    "previous": "પાછળ",
+    "next": "આગળ"
+  },
+  "footer": {
+    "rights": "સર્વાધિકાર સુરક્ષિત."
+  },
+  "language": {
+    "label": "ગુ"
+  }
+}

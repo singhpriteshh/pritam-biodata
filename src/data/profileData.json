@@ -1,0 +1,165 @@
+{
+  "hero": {
+    "title": "PRITAM",
+    "titleAccent": "SINGH",
+    "tagline": "Dedicated and detail-oriented professional with a passion for engineering excellence. Specialized in service engineering and problem-solving.",
+    "stats": [
+      {
+        "value": "BE",
+        "label": "MECHANICAL ENGINEERING"
+      },
+      {
+        "value": "5'11\"",
+        "label": "HEIGHT"
+      },
+      {
+        "value": "B+",
+        "label": "BLOOD GROUP"
+      }
+    ],
+    "highlights": [
+      {
+        "title": "REGIONAL SERVICE ENGINEER",
+        "subtitle": "STANLEY BLACK & DECKER",
+        "color": "orange"
+      },
+      {
+        "title": "8 - 10 LPA",
+        "subtitle": "ANNUAL INCOME",
+        "color": "green"
+      }
+    ]
+  },
+  "personal": {
+    "name": "Pritam Singh",
+    "dateOfBirth": "12/04/1998",
+    "placeOfBirth": "Bihar",
+    "rashi": "Virgo (Kanya)",
+    "religion": "Hindu",
+    "caste": "Kushwaha",
+    "gotra": "Kashyap",
+    "height": "5 ft. 11 in.",
+    "bloodGroup": "B+",
+    "complexion": "Wheatish",
+    "photo": "/profile.jpeg",
+    "languagesKnown": "Hindi, English, Gujarati",
+    "gallery": [
+      "/profile.jpeg",
+      "/gallery1.jpeg",
+      "/gallery2.jpeg",
+      "/gallery3.jpeg",
+      "/gallery4.jpeg",
+      "/gallery5.jpeg",
+      "/gallery6.jpeg"
+    ]
+  },
+  "professional": {
+    "education": "BE in Mechanical Engineering",
+    "occupation": "Regional Service Engineer",
+    "company": "Stanley Black & Decker",
+    "income": "8 - 10 LPA",
+    "description": "Working as a Regional Service Engineer at Stanley Black & Decker, based in USA (having iconic brands like DEWALT, CRAFTSMAN, BLACK+DECKER & STANLEY), with 50,000+ employees and presence in 60+ countries. Overseeing technical support, maintenance, field service teams, warranty solutions, and customer uptime across key regions in India for professional & industrial clients."
+  },
+  "education": [
+    {
+      "degree": "B.Tech in Mechanical Engineering",
+      "institution": "Bachelor of Technology",
+      "year": "2020 - 2021",
+      "score": "8.32",
+      "scoreType": "CGPA"
+    },
+    {
+      "degree": "Diploma in Mechanical Engineering",
+      "institution": "Diploma",
+      "year": "2017 - 2018",
+      "score": "8.81",
+      "scoreType": "CGPA"
+    },
+    {
+      "degree": "SSC",
+      "institution": "Secondary School Certificate",
+      "year": "2013 - 2014",
+      "score": "75%",
+      "scoreType": "percentage"
+    }
+  ],
+  "family": {
+    "members": [
+      {
+        "relation": "Father",
+        "name": "Ashok Singh",
+        "occupation": "Private Job",
+        "icon": "👨‍💼",
+        "qualification": "Graduate",
+        "about": "Experienced professional working in private sector."
+      },
+      {
+        "relation": "Mother",
+        "name": "Manju Devi",
+        "occupation": "House Wife",
+        "icon": "👩‍🏫",
+        "qualification": "High School",
+        "about": "Dedicated homemaker managing the household."
+      },
+      {
+        "relation": "Sister",
+        "name": "Priti Singh",
+        "occupation": "Beutician",
+        "icon": "👩",
+        "qualification": "MCOM",
+        "about": "Beutician working in home."
+      },
+      {
+        "relation": "Brother",
+        "name": "Pritesh Singh",
+        "occupation": "Software Engineer",
+        "icon": "👨‍💻",
+        "qualification": "B.Tech in Computer Science",
+        "about": "Working as a Software Engineer in Private Sector."
+      }
+    ]
+  },
+  "contact": {
+    "address": "Kadi, Mehsana, Gujarat",
+    "phone": "9428552535",
+    "email": ""
+  },
+  "social": {
+    "linkedin": "",
+    "github": "",
+    "instagram": "",
+    "twitter": ""
+  },
+  "navItems": [
+    {
+      "id": "home",
+      "label": "Home",
+      "icon": "home"
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "icon": "user"
+    },
+    {
+      "id": "professional",
+      "label": "Career",
+      "icon": "briefcase"
+    },
+    {
+      "id": "education",
+      "label": "Education",
+      "icon": "graduation"
+    },
+    {
+      "id": "family",
+      "label": "Family",
+      "icon": "users"
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "icon": "phone"
+    }
+  ]
+}

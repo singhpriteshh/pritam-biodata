@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "होम",
+    "about": "परिचय",
+    "career": "करियर",
+    "education": "शिक्षा",
+    "family": "परिवार",
+    "contact": "संपर्क"
+  },
+  "hero": {
+    "tagline": "इंजीनियरिंग उत्कृष्टता के प्रति समर्पित और विस्तार-उन्मुख पेशेवर। सर्विस इंजीनियरिंग और समस्या-समाधान में विशेषज्ञ।",
+    "mechanicalEngineering": "मैकेनिकल इंजीनियरिंग",
+    "height": "ऊँचाई",
+    "bloodGroup": "रक्त समूह",
+    "annualIncome": "वार्षिक आय"
+  },
+  "sections": {
+    "personalDetails": "व्यक्तिगत",
+    "detailsAccent": "विवरण",
+    "professionalDetails": "व्यावसायिक",
+    "educationDetails": "शिक्षा",
+    "familyDetails": "पारिवारिक",
+    "contactDetails": "संपर्क"
+  },
+  "personal": {
+    "dateOfBirth": "जन्म तिथि",
+    "placeOfBirth": "जन्म स्थान",
+    "rashi": "राशि",
+    "religion": "धर्म",
+    "caste": "जाति",
+    "gotra": "गोत्र",
+    "height": "ऊँचाई",
+    "bloodGroup": "रक्त समूह",
+    "complexion": "रंग",
+    "languagesKnown": "ज्ञात भाषाएँ"
+  },
+  "professional": {
+    "education": "शिक्षा",
+    "income": "आय",
+    "description": "स्टेनली ब्लैक एंड डेकर में रीजनल सर्विस इंजीनियर के रूप में कार्यरत — USA स्थित (प्रतिष्ठित ब्रांड: DEWALT, CRAFTSMAN, BLACK+DECKER & STANLEY), 50,000+ कर्मचारी और 60+ देशों में उपस्थिति। भारत के प्रमुख क्षेत्रों में प्रोफेशनल और इंडस्ट्रियल क्लाइंट्स के लिए तकनीकी सहायता, रखरखाव, फील्ड सर्विस टीम, वारंटी समाधान और ग्राहक अपटाइम की देखरेख।"
+  },
+  "family": {
+    "father": "पिता",
+    "mother": "माता",
+    "sister": "बहन",
+    "brother": "भाई",
+    "qualification": "योग्यता",
+    "occupation": "व्यवसाय",
+    "about": "परिचय"
+  },
+  "contact": {
+    "address": "पता",
+    "phone": "फ़ोन",
+    "email": "ईमेल",
+    "letsConnect": "संपर्क करें",
+    "connectText": "रुचि है? फ़ोन पर संपर्क करें या ऊपर दिए गए पते पर आएं।",
+    "callNow": "📞 अभी कॉल करें"
+  },
+  "gallery": {
+    "viewPhotos": "फ़ोटो देखें",
+    "close": "बंद करें",
+    "previous": "पिछला",
+    "next": "अगला"
+  },
+  "footer": {
+    "rights": "सर्वाधिकार सुरक्षित।"
+  },
+  "language": {
+    "label": "हिं"
+  }
+}
