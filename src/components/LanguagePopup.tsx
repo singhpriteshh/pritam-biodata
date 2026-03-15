@@ -9,15 +9,12 @@ const languages = [
 
 export default function LanguagePopup() {
   const { i18n } = useTranslation();
-  const [visible, setVisible] = useState(() => {
-    return !localStorage.getItem('lang_selected');
-  });
+  const [visible, setVisible] = useState(true);
 
   if (!visible) return null;
 
   const selectLang = (code: string) => {
     i18n.changeLanguage(code);
-    localStorage.setItem('lang_selected', code);
     setVisible(false);
   };
 

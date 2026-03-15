@@ -67,5 +67,8 @@
   },
   "language": {
     "label": "EN"
+  },
+  "download": {
+    "pdf": "Download PDF"
   }
 }

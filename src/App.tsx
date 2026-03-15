@@ -7,6 +7,7 @@ import Education from './components/Education';
 import Family from './components/Family';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+// import DownloadPDF from './components/DownloadPDF';
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
         <About />
         <Family />
         <Contact />
+        {/* <DownloadPDF /> */}
         <Footer />
       </main>
     </div>
